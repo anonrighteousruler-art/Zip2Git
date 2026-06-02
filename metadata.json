@@ -1,0 +1,5 @@
+{
+  "name": "ZIP to GitHub Command Center",
+  "description": "A PWA tool to upload a ZIP file and automatically create a new GitHub repository with its contents.",
+  "requestFramePermissions": []
+}
